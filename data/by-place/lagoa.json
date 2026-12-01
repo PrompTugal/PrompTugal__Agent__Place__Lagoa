@@ -262,7 +262,7 @@
   "gaps_intro": "Here is what we could not find, and yes, we looked behind the fishing boats too."
  },
  "latest_news": {
-  "read_at": "2026-12-01T00:54:14Z",
+  "read_at": "2026-12-01T07:39Z",
   "by": "place.lagoa@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -270,7 +270,7 @@
    "url": "https://www.barlavento.pt/premio-literario-santos-stockler-2025-cristina-drios/",
    "source": "Barlavento",
    "date": "2026-11-30",
-   "read_at": "2026-12-01T00:41:02Z",
+   "read_at": "2026-12-01T07:25:19Z",
    "names_place": true
   },
   "items": [
@@ -281,108 +281,9 @@
     "source": "Barlavento",
     "source_site": "https://www.barlavento.pt/",
     "feed": "https://www.barlavento.pt/feed/",
-    "read_at": "2026-12-01T00:41:02Z",
+    "read_at": "2026-12-01T07:25:19Z",
     "mentions_place": true,
     "date": "2026-11-30"
-   },
-   {
-    "title": "Cristina Drios recebe em Lagoa o Prémio Literário Santos Stockler",
-    "url": "https://postal.pt/algarve/cristina-drios-recebe-hoje-em-lagoa-o-premio-literario-santos-stockler/",
-    "published": "2026-11-30T10:39Z",
-    "date": "2026-11-30",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-12-01T00:47:34Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Lagoa supera média nacional no Índice de Sustentabilidade Municipal de 2026",
-    "url": "https://www.barlavento.pt/lagoa-indice-sustentabilidade-municipal-2026/",
-    "published": "2026-11-30T10:21Z",
-    "date": "2026-11-30",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-12-01T00:47:28Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Lagoa dos Salgados tem prazo para ser reserva natural e SPEA-BirdLife quer modelo de gestão",
-    "url": "https://www.barlavento.pt/lagoa-salgados-reserva-natural-2027-spea-birdlife/",
-    "published": "2026-11-26T09:18Z",
-    "date": "2026-11-26",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-12-01T00:47:28Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Governo tem até 2027 para criar Reserva Natural da Lagoa dos Salgados",
-    "url": "https://postal.pt/algarve/governo-tem-ate-2027-para-criar-reserva-natural-da-lagoa-dos-salgados/",
-    "published": "2026-11-26T07:15Z",
-    "date": "2026-11-26",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-12-01T00:47:34Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Livro «Quebrar em caso de emergência climática» da Climáximo apresentado em Lagoa",
-    "url": "https://www.barlavento.pt/quebrar-caso-emergencia-climatica-lagoa/",
-    "published": "2026-11-24T11:19Z",
-    "date": "2026-11-24",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-12-01T00:47:28Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Frei Luís de Sousa sobe ao palco do Auditório Carlos do Carmo em Lagoa",
-    "url": "https://www.barlavento.pt/frei-luis-sousa-lagoa/",
-    "published": "2026-11-24T10:27Z",
-    "date": "2026-11-24",
-    "source": "Barlavento",
-    "source_site": "https://www.barlavento.pt/",
-    "feed": "https://www.barlavento.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-12-01T00:47:28Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Algarve Real Estate Summit reúne 488 participantes do setor imobiliário em Lagoa",
-    "url": "https://postal.pt/algarve/algarve-real-estate-summit-reune-488-participantes-do-setor-imobiliario-em-lagoa/",
-    "published": "2026-11-23T15:50Z",
-    "date": "2026-11-23",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-12-01T00:47:34Z",
-    "mentions_place": true
-   },
-   {
-    "title": "Lagoa instala quiosque que recebe 120 embalagens por minuto",
-    "url": "https://postal.pt/algarve/lagoa-instala-quiosque-que-recebe-120-embalagens-por-minuto/",
-    "published": "2026-11-13T16:00Z",
-    "date": "2026-11-13",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-12-01T00:47:34Z",
-    "mentions_place": true
-   },
-   {
-    "title": "José Águas da Cruz: Lagoa leva a Assembleia às freguesias para ouvir os cidadãos",
-    "url": "https://postal.pt/edicaopapel/jose-aguas-da-cruz-lagoa-leva-a-assembleia-as-freguesias-para-ouvir-os-cidadaos/",
-    "published": "2026-11-07T15:00Z",
-    "date": "2026-11-07",
-    "source": "Postal do Algarve",
-    "source_site": "https://postal.pt/",
-    "feed": "https://postal.pt/?s=Lagoa&feed=rss2",
-    "read_at": "2026-12-01T00:47:34Z",
-    "mentions_place": true
    }
   ]
  }
